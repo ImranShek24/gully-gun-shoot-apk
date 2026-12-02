@@ -1,0 +1,11 @@
+{
+  "appId": "com.gullygunshoot.app",
+  "appName": "Gully Gun Shoot",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
